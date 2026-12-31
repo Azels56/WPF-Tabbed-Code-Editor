@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WpfTabbedCodeEditor", "WpfTabbedCodeEditor\WpfTabbedCodeEditor.csproj", "{FD37FF96-90C2-446B-9C80-2E929765EDD0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FD37FF96-90C2-446B-9C80-2E929765EDD0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD37FF96-90C2-446B-9C80-2E929765EDD0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD37FF96-90C2-446B-9C80-2E929765EDD0}.Debug|x86.ActiveCfg = Debug|x86
+		{FD37FF96-90C2-446B-9C80-2E929765EDD0}.Debug|x86.Build.0 = Debug|x86
+		{FD37FF96-90C2-446B-9C80-2E929765EDD0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD37FF96-90C2-446B-9C80-2E929765EDD0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FD37FF96-90C2-446B-9C80-2E929765EDD0}.Release|x86.ActiveCfg = Release|x86
+		{FD37FF96-90C2-446B-9C80-2E929765EDD0}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {146F3B34-DD9D-44E0-9987-25EB6D1A9275}
+	EndGlobalSection
+EndGlobal

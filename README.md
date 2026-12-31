@@ -1,6 +1,8 @@
 # WPF Tabbed Code Editor
 
-A lightweight, dark-themed **WPF custom `TabControl` and tabbed code editor UI** built with **C# (.NET Framework 4.7.2)** and **AvalonEdit**. It showcases a borderless rounded window shell, custom-templated tabs with inline close buttons, smooth XAML hover color animations, a scrollable tab strip with an inline `+` button, and per-tab Lua syntax highlighting.
+A lightweight, dark-themed **WPF custom `TabControl` and tabbed Lua code editor UI template**, originally designed as a **Roblox executor UI frontend** using **C# (.NET Framework 4.7.2)** and **AvalonEdit**. It showcases a borderless rounded window shell, custom-templated tabs with inline close buttons, smooth XAML hover color animations, a scrollable tab strip with an inline `+` button, and per-tab Lua syntax highlighting.
+
+> **UI-Only Template:** This repository contains only the WPF user interface, XAML animations, tab management, and AvalonEdit code editor — no injection, attachment, or execution backend is included.
 
 ---
 
